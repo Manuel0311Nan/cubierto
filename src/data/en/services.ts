@@ -60,20 +60,20 @@ export const services: Record<ModuleKey, ServicePageData> = {
     path: path('web', 'en'),
     seoTitle: 'Restaurant websites in Alcalá',
     seoDescription:
-      'A website for your restaurant or bar, fast and ready to show up on Google, with your own domain, maintenance included and editable by you from your phone.',
+      'A website for your restaurant or bar, fast and ready to show up on Google, with your own domain, a design made for your restaurant and maintenance included.',
     h1: 'A website for your restaurant, with maintenance included',
     intro:
-      'A fast website, on your own domain, built so people find you when they search for where to eat nearby. You change it whenever you want, and I take care of the rest.',
+      'A fast website, on your own domain, built so people find you when they search for where to eat nearby. You ask for changes and I make them.',
     beforeAfter: [
-      { before: 'Someone built your website years ago and you don’t know how to change it.', after: 'You change text, photos and opening hours from your phone.' },
+      { before: 'Someone built your website years ago and you don’t know how to change it.', after: 'You tell me what you want to change and I change it.' },
       { before: 'When people search for restaurants in your area, you show up late or not at all.', after: 'A website ready for local searches, with your details clear for Google.' },
       { before: 'You pay different people for hosting, the domain and fixes.', after: 'One fee covering hosting, domain, backups and small changes.' },
       { before: 'On a phone it’s slow to load and looks wrong.', after: 'It loads fast on mobile data and looks good on any screen.' },
     ],
     features: [
       { title: 'Ready for Google', text: 'Titles, descriptions and restaurant structured data (address, opening hours, menu, reservations) so Google understands who you are and where you are.' },
-      { title: 'You edit it', text: 'Ready-made sections you can turn on, reorder and fill in: home, about us, gallery, opening hours, directions, contact. The design always stays tidy.' },
-      { title: 'Connected to your menu and reservations', text: 'If you have the other modules, your website shows your featured dishes and the reserve button, with nothing to copy by hand.' },
+      { title: 'Designed for your restaurant', text: 'A design made for you, not a template. If you want to change some text, a photo or your opening hours, send me a WhatsApp and I change it.' },
+      { title: 'Connected to your menu and reservations', text: 'If you have the other modules, your website links to your menu, always up to date, and to the reserve button.' },
       { title: 'Contact form straight to your phone', text: 'Every message from the form reaches you by email and, if you like, on WhatsApp.' },
       { title: 'Legal texts in order', text: 'Legal notice, privacy and cookie policies with your details. No cookie banners, because the analytics don’t use cookies.' },
       { title: 'How many people visit, every month', text: 'A monthly summary with visits and how many people tapped “Call”, “Reserve” or “See menu”.' },

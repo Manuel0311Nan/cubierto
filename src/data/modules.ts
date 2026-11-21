@@ -44,7 +44,7 @@ export const modules: ServiceModule[] = [
     href: path('web', 'es'),
     pitch: 'Una web rápida con tu dominio, pensada para que te encuentren en Google cuando alguien busca dónde comer en tu zona.',
     highlights: [
-      'Tú cambias textos, fotos y horarios cuando quieras',
+      'Diseño hecho para tu local, no una plantilla',
       'Preparada para aparecer en búsquedas locales',
       'Formulario de contacto que te llega al móvil',
       'Hosting, dominio, copias y cambios pequeños incluidos',

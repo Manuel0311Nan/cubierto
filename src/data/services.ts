@@ -77,20 +77,20 @@ export const services: Record<ModuleKey, ServicePageData> = {
     path: path('web', 'es'),
     seoTitle: 'Páginas web para restaurantes en Alcalá',
     seoDescription:
-      'Página web para tu restaurante o bar, rápida y preparada para salir en Google, con dominio propio, mantenimiento incluido y editable por ti desde el móvil.',
+      'Página web para tu restaurante o bar, rápida y preparada para salir en Google, con dominio propio, diseño hecho para tu local y mantenimiento incluido.',
     h1: 'Página web para tu restaurante, con mantenimiento incluido',
     intro:
-      'Una web rápida, con tu dominio y pensada para que te encuentren cuando alguien busca dónde comer en tu zona. La cambias tú cuando quieras, y del resto me ocupo yo.',
+      'Una web rápida, con tu dominio y pensada para que te encuentren cuando alguien busca dónde comer en tu zona. Me pides los cambios y los hago yo.',
     beforeAfter: [
-      { before: 'Tu web la hizo alguien hace años y no sabes cómo cambiarla.', after: 'Cambias textos, fotos y horarios desde el móvil.' },
+      { before: 'Tu web la hizo alguien hace años y no sabes cómo cambiarla.', after: 'Me escribes lo que quieres cambiar y lo cambio yo.' },
       { before: 'Cuando buscan restaurantes en tu zona, sales tarde o no sales.', after: 'Web preparada para búsquedas locales y con tus datos claros para Google.' },
       { before: 'Pagas hosting, dominio y arreglos a personas distintas.', after: 'Una cuota con hosting, dominio, copias y cambios pequeños.' },
       { before: 'En el móvil tarda en cargar y se ve mal.', after: 'Carga rápido con datos móviles y se ve bien en cualquier pantalla.' },
     ],
     features: [
       { title: 'Preparada para Google', text: 'Títulos, descripciones y datos estructurados de restaurante (dirección, horario, carta, reservas) para que Google entienda quién eres y dónde estás.' },
-      { title: 'La editas tú', text: 'Secciones cerradas que puedes activar, ordenar y rellenar: portada, quiénes somos, galería, horario, cómo llegar, contacto. El diseño se mantiene siempre bien.' },
-      { title: 'Conectada con tu carta y tus reservas', text: 'Si tienes los otros módulos, tu web muestra los platos destacados y el botón de reservar, sin copiar nada a mano.' },
+      { title: 'Diseñada para tu local', text: 'Un diseño hecho para ti, no una plantilla. Si quieres cambiar un texto, una foto o el horario, me lo pides por WhatsApp y lo cambio yo.' },
+      { title: 'Conectada con tu carta y tus reservas', text: 'Si tienes los otros módulos, tu web lleva a tu carta, siempre al día, y al botón de reservar.' },
       { title: 'Contacto que te llega al móvil', text: 'Cada mensaje del formulario te llega por email y, si quieres, por WhatsApp.' },
       { title: 'Textos legales en regla', text: 'Aviso legal, privacidad y cookies con tus datos. Sin banners de cookies, porque la analítica no las usa.' },
       { title: 'Cuántos te visitan, cada mes', text: 'Un resumen mensual con visitas y cuántos pulsaron "Llamar", "Reservar" o "Ver carta".' },

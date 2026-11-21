@@ -32,7 +32,7 @@ export const modules: ServiceModule[] = [
     href: path('web', 'en'),
     pitch: 'A fast website on your own domain, built so people find you on Google when they search for where to eat nearby.',
     highlights: [
-      'You change text, photos and opening hours whenever you want',
+      'A design made for your restaurant, not a template',
       'Ready to show up in local searches',
       'A contact form that reaches your phone',
       'Hosting, domain, backups and small changes included',

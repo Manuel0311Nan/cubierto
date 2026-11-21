@@ -60,20 +60,20 @@ export const services: Record<ModuleKey, ServicePageData> = {
     path: path('web', 'pt'),
     seoTitle: 'Sites para restaurantes em Alcalá',
     seoDescription:
-      'Site para o teu restaurante ou bar, rápido e preparado para aparecer no Google, com domínio próprio, manutenção incluída e editável a partir do telemóvel.',
+      'Site para o teu restaurante ou bar, rápido e preparado para aparecer no Google, com domínio próprio, design feito para o teu restaurante e manutenção incluída.',
     h1: 'Site para o teu restaurante, com manutenção incluída',
     intro:
-      'Um site rápido, com o teu domínio e pensado para que te encontrem quando alguém procura onde comer na tua zona. Mudas o que quiseres quando quiseres, e do resto trato eu.',
+      'Um site rápido, com o teu domínio e pensado para que te encontrem quando alguém procura onde comer na tua zona. Pedes-me as alterações e eu faço-as.',
     beforeAfter: [
-      { before: 'O teu site foi feito por alguém há anos e não sabes como o mudar.', after: 'Mudas textos, fotos e horários a partir do telemóvel.' },
+      { before: 'O teu site foi feito por alguém há anos e não sabes como o mudar.', after: 'Dizes-me o que queres mudar e eu mudo.' },
       { before: 'Quando procuram restaurantes na tua zona, apareces tarde ou não apareces.', after: 'Site preparado para pesquisas locais e com os teus dados claros para o Google.' },
       { before: 'Pagas alojamento, domínio e arranjos a pessoas diferentes.', after: 'Uma mensalidade com alojamento, domínio, cópias e pequenas alterações.' },
       { before: 'No telemóvel demora a carregar e vê-se mal.', after: 'Carrega depressa com dados móveis e vê-se bem em qualquer ecrã.' },
     ],
     features: [
       { title: 'Preparado para o Google', text: 'Títulos, descrições e dados estruturados de restaurante (morada, horário, menu, reservas) para que o Google perceba quem és e onde estás.' },
-      { title: 'Editas tu', text: 'Secções prontas que podes ativar, ordenar e preencher: início, quem somos, galeria, horário, como chegar, contacto. O design mantém-se sempre bem.' },
-      { title: 'Ligado ao teu menu e às tuas reservas', text: 'Se tiveres os outros módulos, o teu site mostra os pratos em destaque e o botão de reservar, sem copiar nada à mão.' },
+      { title: 'Desenhado para o teu restaurante', text: 'Um design feito para ti, não um modelo. Se quiseres mudar um texto, uma foto ou o horário, mandas-me um WhatsApp e eu mudo.' },
+      { title: 'Ligado ao teu menu e às tuas reservas', text: 'Se tiveres os outros módulos, o teu site leva ao teu menu, sempre atualizado, e ao botão de reservar.' },
       { title: 'Contactos que te chegam ao telemóvel', text: 'Cada mensagem do formulário chega-te por email e, se quiseres, por WhatsApp.' },
       { title: 'Textos legais em ordem', text: 'Aviso legal, privacidade e cookies com os teus dados. Sem avisos de cookies, porque a análise de visitas não os usa.' },
       { title: 'Quantos te visitam, todos os meses', text: 'Um resumo mensal com as visitas e quantos carregaram em “Ligar”, “Reservar” ou “Ver menu”.' },
