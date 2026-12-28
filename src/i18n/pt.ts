@@ -3,7 +3,7 @@ import type { Dict } from './es';
 /**
  * Português de Portugal. Mesma forma que es.ts. Tratamento por "tu", como em espanhol.
  * Termos: ver glosario.md (menu, menu do dia, taxa de adesão, pacote, sem fidelização, telemóvel, esplanada…).
- * Preços, email e telefone vêm de src/config/site.ts.
+ * Preços, email e WhatsApp vêm de src/config/site.ts.
  */
 export const pt: Dict = {
   meta: {
@@ -99,7 +99,7 @@ export const pt: Dict = {
       },
       {
         title: 'Continuo contigo todos os meses',
-        text: 'Cópias de segurança, atualizações e pequenas alterações incluídas. Se algo falhar, ligas-me a mim.',
+        text: 'Cópias de segurança, atualizações e pequenas alterações incluídas. Se algo falhar, escreves-me a mim.',
       },
     ],
   },
@@ -126,7 +126,7 @@ export const pt: Dict = {
     education: 'Formação',
     promisesTitle: 'O que te posso prometer',
     promises: [
-      { title: 'Falas sempre comigo', text: 'Sem centrais telefónicas nem tickets. Se algo falhar a meio do serviço, ligas-me e eu vejo.' },
+      { title: 'Falas sempre comigo', text: 'Sem centrais telefónicas nem tickets. Se algo falhar a meio do serviço, escreves-me e eu vejo.' },
       { title: 'Sem fidelização', text: 'Ficas porque te serve, não por um contrato. Podes cancelar qualquer módulo quando quiseres.' },
       { title: 'Os teus dados são teus', text: 'Os dados do teu restaurante e dos teus clientes ficam guardados em servidores da União Europeia, e levas-os contigo se saíres.' },
     ],

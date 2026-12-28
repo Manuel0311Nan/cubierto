@@ -2,7 +2,7 @@
  * Textos de la interfaz en español: FUENTE DE VERDAD.
  * en.ts y pt.ts tienen la misma forma (tipo `Dict`): si añades una clave aquí, `npm run check` falla hasta que la traduzcas allí.
  * Los textos largos de cada servicio, preguntas, herramientas y la carta de ejemplo están en src/data/ (y src/data/en|pt/).
- * Precios, email y teléfono no se escriben aquí: llegan como parámetro desde src/config/site.ts.
+ * Precios, email y WhatsApp no se escriben aquí: llegan como parámetro desde src/config/site.ts.
  * Huecos {así} en textos que usa un <script> del navegador: los rellena fill().
  */
 export const es = {
@@ -100,7 +100,7 @@ export const es = {
       },
       {
         title: 'Sigo contigo cada mes',
-        text: 'Copias de seguridad, actualizaciones y cambios pequeños incluidos. Si algo falla, me llamas a mí.',
+        text: 'Copias de seguridad, actualizaciones y cambios pequeños incluidos. Si algo falla, me escribes a mí.',
       },
     ],
   },
@@ -127,7 +127,7 @@ export const es = {
     education: 'Formación',
     promisesTitle: 'Lo que te puedo prometer',
     promises: [
-      { title: 'Hablas siempre conmigo', text: 'Sin centralitas ni tickets. Si algo falla en mitad del servicio, me llamas y lo miro.' },
+      { title: 'Hablas siempre conmigo', text: 'Sin centralitas ni tickets. Si algo falla en mitad del servicio, me escribes y lo miro.' },
       { title: 'Sin permanencia', text: 'Te quedas porque te sirve, no por un contrato. Puedes dar de baja cualquier módulo cuando quieras.' },
       { title: 'Tus datos son tuyos', text: 'Los datos de tu local y de tus clientes se guardan en servidores de la Unión Europea, y te los llevas si te vas.' },
     ],

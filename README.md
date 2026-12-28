@@ -28,7 +28,7 @@ Todo el contenido está en datos, no repartido por los componentes:
 
 | Archivo | Qué contiene |
 |---|---|
-| `src/config/site.ts` | Marca, dominio, email, teléfono, WhatsApp, datos legales, precios, oferta del piloto |
+| `src/config/site.ts` | Marca, dominio, email, WhatsApp, datos legales, precios, oferta del piloto |
 | `src/data/about.ts` | Tu nombre, foto, experiencia, formación, LinkedIn/GitHub. Lo que tenga `[corchetes]` no se publica, así que puedes ir completándolo poco a poco |
 | `src/data/modules.ts` | Texto corto de cada módulo (home) |
 | `src/data/services.ts` | Páginas de servicio: títulos SEO, antes/después, funcionalidades |
@@ -37,7 +37,7 @@ Todo el contenido está en datos, no repartido por los componentes:
 **Pendientes marcados con `TODO` o entre corchetes:**
 
 - [ ] Dominio definitivo en `src/config/site.ts` **y** en `astro.config.mjs` (`site`)
-- [ ] Email real, teléfono y WhatsApp
+- [ ] Email real y WhatsApp
 - [ ] Apellido, foto (`public/manuel.jpg` → `person.photo`), años de experiencia y titulación en `src/data/about.ts`
 - [ ] Datos legales (titular, NIF, dirección) y revisión de `aviso-legal`, `privacidad`, `cookies`; después, quita el aviso amarillo de borrador de `src/layouts/Legal.astro`
 - [ ] Confirmar precios y la oferta del piloto

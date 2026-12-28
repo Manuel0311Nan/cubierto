@@ -116,7 +116,7 @@ scripts/generate-assets.mjs  # iconos PWA desde brand/*.svg
 - **Idiomas:** `Base` añade por su cuenta `canonical`, `hreflang` (con `x-default` al español), `og:locale` e imagen para compartir de cada idioma a partir de `src/i18n/routes.ts`. Títulos y descripciones se escriben para cada idioma, no se traducen palabra por palabra. Las direcciones en español no se cambian nunca.
 - Si cambias el dominio, cámbialo en **`site.ts` y `astro.config.mjs`**.
 - Herramientas en `/herramientas/`: gratis, sin registro y sin cifras del sector sin fuente; los cálculos usan los números que mete el usuario. Cada una enlaza a su servicio.
-- Marca: "Cubierto" es una palabra común. `alternateName` y los perfiles (`profiles` en `site.ts`, salen como `sameAs`) deben usar el mismo nombre, teléfono y web en todas partes.
+- Marca: "Cubierto" es una palabra común. `alternateName` y los perfiles (`profiles` en `site.ts`, salen como `sameAs`) deben usar el mismo nombre y web en todas partes. El teléfono no se publica en la web: el contacto es por WhatsApp, email y formulario.
 - Nuevas páginas por zona (p. ej. `/torrejon-de-ardoz/`) solo con contenido propio real, nunca duplicando texto cambiando el nombre de la ciudad.
 
 ## 9. PWA

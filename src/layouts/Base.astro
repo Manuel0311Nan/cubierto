@@ -38,19 +38,13 @@ const organization = {
   url: site.url,
   description: tr.meta.description,
   email: site.contact.email,
-  ...(site.contact.phone
-    ? {
-        telephone: site.contact.phone,
-        contactPoint: {
-          '@type': 'ContactPoint',
-          contactType: 'sales',
-          telephone: site.contact.phone,
-          email: site.contact.email,
-          areaServed: 'ES',
-          availableLanguage: locales.map((l) => localeInfo[l].htmlLang),
-        },
-      }
-    : {}),
+  contactPoint: {
+    '@type': 'ContactPoint',
+    contactType: 'sales',
+    email: site.contact.email,
+    areaServed: 'ES',
+    availableLanguage: locales.map((l) => localeInfo[l].htmlLang),
+  },
   image: ogImage,
   logo: new URL('/icons/icon-512.png', site.url).href,
   ...(sameAs.length ? { sameAs } : {}),

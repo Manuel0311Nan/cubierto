@@ -6,7 +6,7 @@ export const about: AboutTranslation = {
   intro:
     'I’m a developer and I live in Alcalá de Henares. I’ve spent years building apps and websites for businesses, and now I focus on what bars and restaurants in the area need most: being found, getting booked and having a menu that’s always up to date, without depending on anyone to change a price.',
   promise:
-    'You deal with me directly: the person who sells you the service is the same person who builds it, installs it at your restaurant and answers the phone if something goes wrong.',
+    'You deal with me directly: the person who sells you the service is the same person who builds it, installs it at your restaurant and gets back to you if something goes wrong.',
   experience: [
     {
       title: 'Hospitality platform',

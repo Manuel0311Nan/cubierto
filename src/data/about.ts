@@ -17,7 +17,7 @@ export const person = {
   intro:
     'Soy desarrollador y vivo en Alcalá de Henares. Llevo años haciendo aplicaciones y webs para empresas, y ahora me dedico a lo que más falta hace en los bares y restaurantes de la zona: que te encuentren, que te reserven y que tu carta esté siempre al día, sin depender de nadie para cambiar un precio.',
   promise:
-    'Trato directo conmigo: la persona que te vende el servicio es la misma que lo programa, lo instala en tu local y te coge el teléfono si algo falla.',
+    'Trato directo conmigo: la persona que te vende el servicio es la misma que lo programa, lo instala en tu local y te responde si algo falla.',
 };
 
 export interface TimelineItem {
