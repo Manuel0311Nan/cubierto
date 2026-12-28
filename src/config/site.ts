@@ -73,21 +73,21 @@ export const site = {
   pilot: {
     enabled: true,
     spots: 3, // locales que buscas para el piloto
-    firstMonth: 250, // primer mes con los tres módulos (alta + primera cuota), IVA INCLUIDO. Después, la cuota normal del pack (pricing.pack)
+    firstMonth: 149, // primer mes con los tres módulos (alta + primera cuota), IVA INCLUIDO. Después, la cuota normal del pack (pricing.pack)
   },
 } as const;
 
 export type ModuleKey = 'web' | 'carta' | 'reservas';
 
 /**
- * Precios orientativos sin IVA, salvo `packSetup`, que lleva el IVA incluido.
+ * Precios orientativos sin IVA, salvo las altas (`webSetup` y `packSetup`), que llevan el IVA incluido.
  * Cambia aquí y se actualiza toda la web. Deben coincidir con cubierto/specs (01-contexto y 05-pagos).
  */
 export const pricing = {
   monthly: { web: 39, carta: 24, reservas: 44 } satisfies Record<ModuleKey, number>,
   pack: 79, // los tres módulos juntos
-  webSetup: 499, // alta de la web suelta, pago único, IVA INCLUIDO
-  packSetup: 499, // alta del pack completo (los tres módulos), pago único, IVA INCLUIDO. Incluye la primera cuota
+  webSetup: 299, // alta de la web suelta, pago único, IVA INCLUIDO
+  packSetup: 299, // alta del pack completo (los tres módulos), pago único, IVA INCLUIDO. Incluye la primera cuota
   // La nota de IVA está traducida en src/i18n/ (common.vatNote).
 };
 
