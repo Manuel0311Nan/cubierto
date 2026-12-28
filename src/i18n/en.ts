@@ -3,7 +3,7 @@ import type { Dict } from './es';
 /**
  * English (United States). Same shape as es.ts.
  * Terms: see glosario.md (menu, daily set menu, setup fee, bundle, covers, no-shows…).
- * Prices, email and phone come from src/config/site.ts.
+ * Prices, email and WhatsApp come from src/config/site.ts.
  */
 export const en: Dict = {
   meta: {
@@ -99,7 +99,7 @@ export const en: Dict = {
       },
       {
         title: 'I stay with you every month',
-        text: 'Backups, updates and small changes included. If something breaks, you call me.',
+        text: 'Backups, updates and small changes included. If something breaks, you message me.',
       },
     ],
   },
@@ -126,7 +126,7 @@ export const en: Dict = {
     education: 'Education',
     promisesTitle: 'What I can promise you',
     promises: [
-      { title: 'You always talk to me', text: 'No call centers, no tickets. If something breaks in the middle of service, you call me and I look into it.' },
+      { title: 'You always talk to me', text: 'No call centers, no tickets. If something breaks in the middle of service, you message me and I look into it.' },
       { title: 'No long-term contract', text: 'You stay because it works for you, not because of a contract. Cancel any module whenever you want.' },
       { title: 'Your data is yours', text: 'Your restaurant’s and your guests’ data is stored on servers in the European Union, and you take it with you if you leave.' },
     ],

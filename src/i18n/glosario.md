@@ -32,4 +32,4 @@ Cómo se dice cada término en las tres versiones de la web. Inglés de EE. UU. 
 
 **Tono.** El mismo que en español: cercano, frases cortas, desde el punto de vista del dueño, sin tecnologías en los textos. Inglés: "you". Portugués: "tu" (o teu restaurante, mudas um preço).
 
-**Formatos.** Precios con `money()` / `money2()` de `format.ts` (es `24 €`, en `€24`, pt `24 €`). Horas de la demo en 24 h en los tres idiomas (es un restaurante en España). Teléfono con prefijo `+34` fuera del español (`phoneDisplayIntl`).
+**Formatos.** Precios con `money()` / `money2()` de `format.ts` (es `24 €`, en `€24`, pt `24 €`). Horas de la demo en 24 h en los tres idiomas (es un restaurante en España).

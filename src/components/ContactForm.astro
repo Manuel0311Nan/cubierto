@@ -43,8 +43,7 @@ const wa = site.contact.whatsapp;
       <p>{c.intro}</p>
       <ul class="direct">
         <li><a href={`mailto:${site.contact.email}`}>{site.contact.email}</a></li>
-        {site.contact.phone && <li><a href={`tel:${site.contact.phone}`} data-umami-event="llamar">{locale === 'es' ? site.contact.phoneDisplay : site.contact.phoneDisplayIntl}</a></li>}
-        {wa && <li><a href={`https://wa.me/${wa}`} rel="noopener">{c.whatsapp}</a></li>}
+        {wa && <li><a href={`https://wa.me/${wa}`} rel="noopener" data-umami-event="whatsapp">{c.whatsapp}</a></li>}
       </ul>
     </div>
 
